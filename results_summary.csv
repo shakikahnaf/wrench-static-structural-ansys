@@ -1,0 +1,12 @@
+quantity,value,unit
+"Total deformation (max, upper jaw tip)",0.1299,mm
+"Von Mises stress (max, sharp corner at the hexagon end)",162.61,MPa
+Beam-theory stress at the same section,93.15,MPa
+"Von Mises stress at x = 40 mm on the handle, Ansys",73.03,MPa
+"Von Mises stress at x = 40 mm on the handle, beam theory",73.04,MPa
+Von Mises stress in the jaw fillet (max),52.64,MPa
+Von Mises stress at the hexagon (max),107.74,MPa
+Reaction force at the hexagon (vertical),131.59,N
+Load by hand (2 MPa x 3 mm x 21.93 mm),131.59,N
+Nodes,19339,-
+Solid elements (SOLID186),3606,-
